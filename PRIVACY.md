@@ -25,13 +25,15 @@ This information is used to provide the requested voice integration, account lin
 
 ## 3. Data storage and security
 
-Authentication tokens, account mappings and preferences are stored locally on the user's device.
+Authentication tokens, account mappings and preferences are processed locally on the user's device.
 
-The current version stores authentication tokens in the local addon configuration without application-level encryption.
+On Windows, OAuth2 access and refresh tokens are encrypted at rest using Windows Data Protection API (DPAPI).
 
-Users should not share configuration files containing authentication credentials.
+When secure persistent storage is unavailable, authentication tokens are retained only in memory and are discarded when Minecraft closes.
 
-LabyCord uses OAuth2 with PKCE and does not embed a Discord Client Secret.
+LabyCord uses OAuth2 with PKCE and does not embed a Discord Client Secret or a fixed encryption key.
+
+Users should not share addon configuration files or backups, particularly those created using earlier versions of LabyCord.
 
 LabyCord does not operate a centralized backend or external database for user information.
 
