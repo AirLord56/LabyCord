@@ -42,7 +42,7 @@ Please refer to the [Privacy Policy](PRIVACY.md) for information about data proc
 
 Developer: AirLord56
 
-Contact: [INSERT SUPPORT EMAIL]
+Contact: @airlord56 on Discord
 
 ## 9. Changes
 
