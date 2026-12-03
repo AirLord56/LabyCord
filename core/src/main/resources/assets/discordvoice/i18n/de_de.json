@@ -1,0 +1,206 @@
+{
+  "discordvoice": {
+    "settings": {
+      "name": "LabyCord",
+      "enabled": {
+        "name": "Addon aktivieren",
+        "description": "Aktiviert die Sprachintegration von Discord."
+      },
+      "discordStatus": {
+        "name": "Discord-Status",
+        "description": "Aktueller Verbindungsstatus von Discord.",
+        "states": {
+          "connected": "Verbunden",
+          "connecting": "Verbindung wird hergestellt...",
+          "disconnected": "Nicht verbunden",
+          "disabled": "Deaktiviert",
+          "handshaking": "Verbinden...",
+          "authorizing": "Autorisieren...",
+          "subscribing": "Sprachkanal...",
+          "ipcUnavailable": "IPC nicht bereit",
+          "retrying": "Neu verbinden...",
+          "authorizationRequired": "Erneut verbinden",
+          "authorizationTimeout": "Auth.-Timeout",
+          "authorizationRejected": "Auth. abgelehnt",
+          "rpcRejected": "RPC abgelehnt",
+          "invalidApplication": "Ungültige App-ID",
+          "timedOut": "Zeitlimit erreicht"
+        }
+      },
+      "connectDiscord": {
+        "name": "Mit Discord verbinden",
+        "description": "Autorisiere dein Discord-Konto oder stelle die Verbindung erneut her. Das Addon muss aktiviert sein. Unter Windows werden Tokens mit DPAPI geschützt. Ist dies nicht verfügbar, bleiben sie nur für diese Minecraft-Sitzung im Arbeitsspeicher. Gib deine Konfiguration nicht weiter.",
+        "text": "Verbinden"
+      },
+      "unlinkDiscord": {
+        "name": "Kontoverknüpfung aufheben",
+        "description": "Trennt die Discord-Verbindung und löscht die lokalen Tokens. Um die Autorisierung vollständig zu widerrufen, entferne LabyCord in Discord unter Benutzereinstellungen → Autorisierte Apps.",
+        "text": "Verknüpfung aufheben"
+      },
+      "debug": {
+        "name": "Debug-Protokollierung",
+        "description": "Protokolliert technische Informationen zur Discord-Verbindung, ohne Paketinhalte offenzulegen."
+      },
+      "header": {
+        "authentication": {
+          "name": "Authentifizierung"
+        },
+        "debug": {
+          "name": "Debug"
+        },
+        "chat": {
+          "name": "Chatnachrichten"
+        },
+        "heads": {
+          "name": "Spielerköpfe"
+        },
+        "hotkeys": {
+          "name": "Tastenkürzel"
+        }
+      },
+      "chatMessages": {
+        "name": "Chatnachrichten",
+        "description": "Zeigt im Spielchat an, wenn jemand deinen Sprachkanal betritt, verlässt, sein Mikrofon stummschaltet oder sich taubschaltet."
+      },
+      "chatJoin": {
+        "name": "Beitritte",
+        "description": "Benachrichtigt dich, wenn jemand den Sprachkanal betritt."
+      },
+      "chatLeave": {
+        "name": "Austritte",
+        "description": "Benachrichtigt dich, wenn jemand den Sprachkanal verlässt."
+      },
+      "chatMute": {
+        "name": "Mikrofonstummschaltung",
+        "description": "Benachrichtigt dich, wenn jemand sein Mikrofon stummschaltet oder die Stummschaltung aufhebt."
+      },
+      "chatDeafen": {
+        "name": "Taubschaltung",
+        "description": "Benachrichtigt dich, wenn jemand sich taubschaltet oder die Taubschaltung aufhebt."
+      },
+      "chatOwnActions": {
+        "name": "Eigene Aktionen anzeigen",
+        "description": "Zeigt auch Benachrichtigungen zu deinen eigenen Aktionen an."
+      },
+      "addMinecraftLink": {
+        "name": "Minecraft-Verknüpfung hinzufügen",
+        "description": "Verknüpfe Discord-Nutzer mit Minecraft-Konten, um ihre 3D-Skin-Köpfe im HUD anzuzeigen.",
+        "minecraftNick": {
+          "name": "Minecraft-Benutzername",
+          "description": "Gib den Minecraft-Benutzernamen des Spielers ein, dessen Kopf angezeigt werden soll. Beispiel: AirLord56."
+        },
+        "discordId": {
+          "name": "Discord-ID oder Benutzername",
+          "description": "Gib eine Discord-Benutzer-ID (empfohlen) oder einen Benutzernamen ohne @ ein. Aktiviere den Entwicklermodus in Discord, klicke mit der rechten Maustaste auf den Nutzer und wähle Benutzer-ID kopieren. Es wird nur das Format geprüft, nicht das Konto selbst."
+        },
+        "saveLink": {
+          "name": "Verknüpfung speichern",
+          "description": "Fügt die Verknüpfung zwischen Discord und Minecraft hinzu oder aktualisiert sie.",
+          "text": "Speichern"
+        },
+        "removeLink": {
+          "name": "Verknüpfung entfernen",
+          "description": "Entfernt die Verknüpfung zur eingegebenen Discord-ID oder zum Benutzernamen.",
+          "text": "Entfernen"
+        },
+        "messages": {
+          "saved": "Minecraft-Verknüpfung erfolgreich gespeichert.",
+          "removed": "Minecraft-Verknüpfung erfolgreich entfernt.",
+          "invalidNick": "Ungültiger Minecraft-Benutzername.",
+          "invalidId": "Gib eine gültige Discord-ID oder einen gültigen Benutzernamen ein. Ob das Konto existiert, wird nicht geprüft.",
+          "notFound": "Für diese Kennung wurde keine gespeicherte Verknüpfung gefunden.",
+          "duplicate": "Für diese Kennung existiert bereits eine Verknüpfung."
+        }
+      },
+      "autoLinkOwnAccount": {
+        "name": "Eigenes Konto automatisch verknüpfen",
+        "description": "Zeigt automatisch deinen Minecraft-Kopf an, wenn du mit Discord verbunden bist. Die Verknüpfung wird nur lokal verwendet. Dein Minecraft-Benutzername wird an den Bildanbieter übermittelt, um den Kopf abzurufen. Bei Offline-Konten kann der Skin eines anderen Spielers mit demselben Namen angezeigt werden. Deaktiviere diese Option, um dies zu vermeiden."
+      },
+      "muteKey": {
+        "name": "Mikrofon stummschalten",
+        "description": "Taste zum Stummschalten oder Aktivieren deines Mikrofons in Discord. Ohne Tastenbelegung ist das Tastenkürzel deaktiviert."
+      },
+      "deafenKey": {
+        "name": "Taubschaltung umschalten",
+        "description": "Taste zum Aktivieren oder Aufheben deiner Taubschaltung in Discord. Ohne Tastenbelegung ist das Tastenkürzel deaktiviert."
+      },
+      "manageMinecraftLinks": {
+        "name": "Minecraft-Verknüpfungen verwalten",
+        "description": "Zeige deine lokal gespeicherten Minecraft-Verknüpfungen an, bearbeite oder entferne sie.",
+        "savedLinks": {
+          "name": "Gespeicherte Verknüpfungen",
+          "description": "Wähle eine Verknüpfung aus der Liste aus. Bearbeite die Discord-Kennung und den Minecraft-Benutzernamen und speichere die Änderungen oder entferne die ausgewählte Verknüpfung. Eine leere Liste bedeutet, dass keine Verknüpfungen gespeichert sind.",
+          "discordHint": "Discord-ID oder Benutzername",
+          "minecraftHint": "Minecraft-Benutzername",
+          "save": "Speichern",
+          "remove": "Entfernen"
+        }
+      }
+    },
+    "hudWidget": {
+      "discordVoice": {
+        "name": "LabyCord",
+        "notConnected": "Discord ist nicht verbunden",
+        "noChannel": "Du bist in keinem Sprachkanal",
+        "more": "weitere",
+        "preview": {
+          "channel": "Spielzimmer",
+          "speaker": "Lena",
+          "muted": "Lukas",
+          "deafened": "Hannah",
+          "serverMuted": "Felix"
+        },
+        "showBackground": {
+          "name": "Hintergrund anzeigen",
+          "description": "Zeigt einen dunklen Hintergrund hinter der Liste an. Ist die Option deaktiviert, ist die Liste vollständig transparent."
+        },
+        "showFrames": {
+          "name": "Rahmen anzeigen",
+          "description": "Zeigt neben jedem Namen ein umrahmtes Quadrat an. Ohne Rahmen ist die Liste kompakter."
+        },
+        "showStatusIcons": {
+          "name": "Statussymbole anzeigen",
+          "description": "Zeigt ein Mikrofon- oder Kopfhörersymbol neben stumm- oder taubgeschalteten Nutzern an. Rote Symbole zeigen an, dass die Stumm- oder Taubschaltung durch den Server erfolgt ist."
+        },
+        "speakersFirst": {
+          "name": "Sprechende Nutzer bevorzugen",
+          "description": "Wenn nicht alle Nutzer des Sprachkanals angezeigt werden können, werden sprechende Nutzer und du selbst bevorzugt."
+        },
+        "showHiddenCount": {
+          "name": "Anzahl ausgeblendeter Nutzer anzeigen",
+          "description": "Fügt eine Zeile mit der Anzahl der Nutzer hinzu, die nicht in die Liste passen."
+        },
+        "maxDisplayedUsers": {
+          "name": "Angezeigte Nutzer",
+          "description": "Maximale Anzahl der Nutzer, die in der Liste angezeigt werden."
+        },
+        "maxNameLength": {
+          "name": "Maximale Namenslänge",
+          "description": "Längere Benutzernamen und Kanalnamen werden mit Auslassungspunkten gekürzt, damit die Liste nicht zu breit wird."
+        },
+        "showHeads": {
+          "name": "Spielerköpfe anzeigen",
+          "description": "Zeigt den 3D-Minecraft-Kopf an, wenn ein Konto verknüpft ist. Ohne Verknüpfung oder bei deaktivierter Option gilt die Einstellung für Discord-Avatare. Die Bilder werden aus dem Internet heruntergeladen."
+        },
+        "showDiscordAvatars": {
+          "name": "Discord-Avatare anzeigen",
+          "description": "Zeigt den Discord-Avatar an, wenn kein Minecraft-Kopf verwendet wird. Deaktiviere diese Option, um stattdessen den Anfangsbuchstaben des Namens anzuzeigen. Ist kein Avatar verfügbar, wird der Anfangsbuchstabe angezeigt."
+        },
+        "fitToScreen": {
+          "name": "An Bildschirm anpassen",
+          "description": "Reduziert die Anzahl angezeigter Nutzer, wenn die Liste nicht in die verfügbare Bildschirmhöhe passt."
+        },
+        "unknownChannel": "Sprachkanal",
+        "unknownUser": "Unbekannt"
+      }
+    },
+    "chat": {
+      "join": " ist dem Sprachkanal beigetreten",
+      "leave": " hat den Sprachkanal verlassen",
+      "mute": " hat sich stummgeschaltet",
+      "unmute": " hat die Stummschaltung aufgehoben",
+      "deafen": " hat sich taubgeschaltet",
+      "undeafen": " hat die Taubschaltung aufgehoben"
+    }
+  }
+}

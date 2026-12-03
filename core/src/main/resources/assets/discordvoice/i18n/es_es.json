@@ -1,0 +1,206 @@
+{
+  "discordvoice": {
+    "settings": {
+      "name": "LabyCord",
+      "enabled": {
+        "name": "Activar addon",
+        "description": "Activa la integración de voz de Discord."
+      },
+      "discordStatus": {
+        "name": "Estado de Discord",
+        "description": "Estado actual de la conexión con Discord.",
+        "states": {
+          "connected": "Conectado",
+          "connecting": "Conectando...",
+          "disconnected": "Desconectado",
+          "disabled": "Desactivado",
+          "handshaking": "Conectando...",
+          "authorizing": "Autorizando...",
+          "subscribing": "Cargando voz...",
+          "ipcUnavailable": "IPC no disponible",
+          "retrying": "Reconectando...",
+          "authorizationRequired": "Vuelve a conectar",
+          "authorizationTimeout": "Aut. sin respuesta",
+          "authorizationRejected": "Aut. rechazada",
+          "rpcRejected": "RPC rechazado",
+          "invalidApplication": "ID no válido",
+          "timedOut": "Tiempo agotado"
+        }
+      },
+      "connectDiscord": {
+        "name": "Conectar con Discord",
+        "description": "Autoriza tu cuenta de Discord o reintenta la conexión. El addon debe estar activado. En Windows, los tokens se protegen con DPAPI; si no está disponible, solo se conservan durante esta sesión de Minecraft. No compartas la configuración.",
+        "text": "Conectar"
+      },
+      "unlinkDiscord": {
+        "name": "Desvincular cuenta",
+        "description": "Desconecta Discord y elimina los tokens locales. Para revocar el acceso en Discord, elimina LabyCord en Ajustes de usuario → Aplicaciones autorizadas.",
+        "text": "Desvincular"
+      },
+      "debug": {
+        "name": "Registro de depuración",
+        "description": "Registra información técnica de la conexión con Discord sin mostrar el contenido de los paquetes."
+      },
+      "header": {
+        "authentication": {
+          "name": "Autenticación"
+        },
+        "debug": {
+          "name": "Depuración"
+        },
+        "chat": {
+          "name": "Mensajes en el chat"
+        },
+        "heads": {
+          "name": "Cabezas"
+        },
+        "hotkeys": {
+          "name": "Atajos de teclado"
+        }
+      },
+      "chatMessages": {
+        "name": "Mensajes en el chat",
+        "description": "Escribe en el chat del juego cuando alguien entra, sale, se silencia o se ensordece en tu canal de voz."
+      },
+      "chatJoin": {
+        "name": "Entradas",
+        "description": "Avisa cuando alguien entra en el canal."
+      },
+      "chatLeave": {
+        "name": "Salidas",
+        "description": "Avisa cuando alguien sale del canal."
+      },
+      "chatMute": {
+        "name": "Silenciar micro",
+        "description": "Avisa cuando alguien se silencia o se desilencia."
+      },
+      "chatDeafen": {
+        "name": "Ensordecer",
+        "description": "Avisa cuando alguien se ensordece o se desensordece."
+      },
+      "chatOwnActions": {
+        "name": "Incluir mis acciones",
+        "description": "Muestra también los avisos de lo que haces tú."
+      },
+      "addMinecraftLink": {
+        "name": "Añadir vínculo de Minecraft",
+        "description": "Vincula usuarios de Discord con sus cuentas de Minecraft para mostrar las cabezas 3D de sus skins en el HUD.",
+        "minecraftNick": {
+          "name": "Nick de Minecraft",
+          "description": "Introduce el nombre del jugador de Minecraft cuya cabeza quieres mostrar. Por ejemplo: AirLord56."
+        },
+        "discordId": {
+          "name": "ID o nombre de usuario de Discord",
+          "description": "Introduce el ID (recomendado) o nombre de usuario de Discord, sin @. Activa el modo desarrollador, haz clic derecho en el usuario y selecciona Copiar ID de usuario. Solo se valida el formato; no se verifica la cuenta."
+        },
+        "saveLink": {
+          "name": "Guardar vínculo",
+          "description": "Añade o actualiza el vínculo entre Discord y Minecraft.",
+          "text": "Guardar"
+        },
+        "removeLink": {
+          "name": "Eliminar vínculo",
+          "description": "Elimina el vínculo asociado al ID o nombre de usuario de Discord introducido.",
+          "text": "Eliminar"
+        },
+        "messages": {
+          "saved": "Vínculo de Minecraft guardado correctamente.",
+          "removed": "Vínculo de Minecraft eliminado correctamente.",
+          "invalidNick": "El nombre de Minecraft no es válido.",
+          "invalidId": "Introduce un ID o nombre de usuario de Discord con formato válido. No se comprueba si la cuenta existe.",
+          "notFound": "No existe un vínculo guardado para ese identificador.",
+          "duplicate": "Ya existe un vínculo con ese identificador."
+        }
+      },
+      "autoLinkOwnAccount": {
+        "name": "Vincular mi cuenta automáticamente",
+        "description": "Muestra automáticamente la cabeza 3D de tu cuenta de Minecraft cuando estés conectado a Discord. El vínculo solo se utiliza localmente. El nombre de Minecraft se envía al proveedor de imágenes para obtener la cabeza. En cuentas offline puede mostrarse la skin de otro jugador con el mismo nombre. Desactiva esta opción para evitarlo."
+      },
+      "muteKey": {
+        "name": "Silenciar micro",
+        "description": "Tecla para silenciar o activar tu micro en Discord. Sin tecla asignada, el atajo está desactivado."
+      },
+      "deafenKey": {
+        "name": "Ensordecerse",
+        "description": "Tecla para ensordecerte o desensordecerte en Discord. Sin tecla asignada, el atajo está desactivado."
+      },
+      "manageMinecraftLinks": {
+        "name": "Gestionar vínculos de Minecraft",
+        "description": "Consulta, edita o elimina tus vínculos locales guardados.",
+        "savedLinks": {
+          "name": "Vínculos guardados",
+          "description": "Selecciona un vínculo en la lista. Edita el identificador de Discord y el nombre de Minecraft y guarda, o elimina el vínculo seleccionado. Una lista vacía significa que no hay vínculos guardados.",
+          "discordHint": "ID o nombre de usuario de Discord",
+          "minecraftHint": "Nombre de Minecraft",
+          "save": "Guardar",
+          "remove": "Eliminar"
+        }
+      }
+    },
+    "hudWidget": {
+      "discordVoice": {
+        "name": "LabyCord",
+        "notConnected": "Discord no está conectado",
+        "noChannel": "No estás en un canal de voz",
+        "more": "más",
+        "preview": {
+          "channel": "Sala de juegos",
+          "speaker": "Marta",
+          "muted": "Pablo",
+          "deafened": "Lucía",
+          "serverMuted": "Dani"
+        },
+        "showBackground": {
+          "name": "Mostrar fondo",
+          "description": "Dibuja un panel oscuro detrás de la lista. Desactivado, la lista es totalmente transparente."
+        },
+        "showFrames": {
+          "name": "Mostrar recuadros",
+          "description": "Muestra un recuadro junto a cada nombre. Sin recuadros, la lista es más compacta."
+        },
+        "showStatusIcons": {
+          "name": "Mostrar iconos de estado",
+          "description": "Muestra un icono de micro o cascos junto a quien está silenciado o ensordecido. Los iconos rojos indican que lo ha hecho el servidor."
+        },
+        "speakersFirst": {
+          "name": "Priorizar a quien habla",
+          "description": "Si el canal tiene más usuarios de los que caben, se muestran primero quienes hablan y tú."
+        },
+        "showHiddenCount": {
+          "name": "Mostrar los ocultos",
+          "description": "Añade una línea con el número de usuarios que no caben en la lista."
+        },
+        "maxDisplayedUsers": {
+          "name": "Usuarios mostrados",
+          "description": "Número máximo de usuarios que se muestran en la lista."
+        },
+        "maxNameLength": {
+          "name": "Longitud máxima del nombre",
+          "description": "Los nombres de usuario y del canal más largos se cortan con puntos suspensivos para que la lista no se ensanche demasiado."
+        },
+        "showHeads": {
+          "name": "Mostrar cabezas",
+          "description": "Muestra la cabeza 3D de Minecraft si hay un vínculo. Si no hay vínculo o desactivas esta opción, se utiliza el ajuste de avatares de Discord. Las imágenes se descargan de internet."
+        },
+        "showDiscordAvatars": {
+          "name": "Mostrar avatares de Discord",
+          "description": "Muestra el avatar de Discord cuando no se utiliza una cabeza de Minecraft. Desactiva esta opción para mostrar la inicial del nombre. Si no hay un avatar disponible, se muestra la inicial."
+        },
+        "fitToScreen": {
+          "name": "Ajustar a la pantalla",
+          "description": "Reduce el número de usuarios mostrados si la lista no cabe en la altura de la pantalla."
+        },
+        "unknownChannel": "Canal de voz",
+        "unknownUser": "Desconocido"
+      }
+    },
+    "chat": {
+      "join": " se ha unido al canal de voz",
+      "leave": " ha salido del canal de voz",
+      "mute": " se ha muteado",
+      "unmute": " se ha desmuteado",
+      "deafen": " se ha ensordecido",
+      "undeafen": " se ha desensordecido"
+    }
+  }
+}

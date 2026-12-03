@@ -1,0 +1,206 @@
+{
+  "discordvoice": {
+    "settings": {
+      "name": "LabyCord",
+      "enabled": {
+        "name": "Enable addon",
+        "description": "Enables Discord voice integration."
+      },
+      "discordStatus": {
+        "name": "Discord status",
+        "description": "Current Discord connection status.",
+        "states": {
+          "connected": "Connected",
+          "connecting": "Connecting...",
+          "disconnected": "Disconnected",
+          "disabled": "Disabled",
+          "handshaking": "Connecting...",
+          "authorizing": "Authorizing...",
+          "subscribing": "Loading voice...",
+          "ipcUnavailable": "IPC unavailable",
+          "retrying": "Reconnecting...",
+          "authorizationRequired": "Connect again",
+          "authorizationTimeout": "Auth timed out",
+          "authorizationRejected": "Auth rejected",
+          "rpcRejected": "RPC rejected",
+          "invalidApplication": "Invalid app ID",
+          "timedOut": "Timed out"
+        }
+      },
+      "connectDiscord": {
+        "name": "Connect to Discord",
+        "description": "Authorize your Discord account or retry the connection. The addon must be enabled. On Windows, tokens are protected using DPAPI; when unavailable, they are kept only for this Minecraft session. Do not share the configuration.",
+        "text": "Connect"
+      },
+      "unlinkDiscord": {
+        "name": "Unlink account",
+        "description": "Disconnects Discord and deletes the local tokens. To revoke access remotely, remove LabyCord in Discord User Settings → Authorized Apps.",
+        "text": "Unlink"
+      },
+      "debug": {
+        "name": "Debug Logging",
+        "description": "Logs technical Discord connection information without exposing packet contents."
+      },
+      "header": {
+        "authentication": {
+          "name": "Authentication"
+        },
+        "debug": {
+          "name": "Debug"
+        },
+        "chat": {
+          "name": "Chat messages"
+        },
+        "heads": {
+          "name": "Heads"
+        },
+        "hotkeys": {
+          "name": "Hotkeys"
+        }
+      },
+      "chatMessages": {
+        "name": "Chat messages",
+        "description": "Writes in the game chat when someone joins, leaves, mutes or deafens in your voice channel."
+      },
+      "chatJoin": {
+        "name": "Joins",
+        "description": "Notifies when someone joins the channel."
+      },
+      "chatLeave": {
+        "name": "Leaves",
+        "description": "Notifies when someone leaves the channel."
+      },
+      "chatMute": {
+        "name": "Mute",
+        "description": "Notifies when someone mutes or unmutes."
+      },
+      "chatDeafen": {
+        "name": "Deafen",
+        "description": "Notifies when someone deafens or undeafens."
+      },
+      "chatOwnActions": {
+        "name": "Include my actions",
+        "description": "Also shows the messages for what you do."
+      },
+      "addMinecraftLink": {
+        "name": "Add Minecraft Link",
+        "description": "Link Discord users to Minecraft accounts to display their 3D skin heads in the HUD.",
+        "minecraftNick": {
+          "name": "Minecraft Username",
+          "description": "Enter the Minecraft username of the player whose head you want to display. For example: AirLord56."
+        },
+        "discordId": {
+          "name": "Discord ID or Username",
+          "description": "Enter a Discord user ID (recommended) or username, without @. Enable Developer Mode in Discord, right-click the user and select Copy User ID. Only the format is checked; the account is not verified."
+        },
+        "saveLink": {
+          "name": "Save Link",
+          "description": "Add or update the link between Discord and Minecraft.",
+          "text": "Save"
+        },
+        "removeLink": {
+          "name": "Remove Link",
+          "description": "Remove the link associated with the entered Discord ID or username.",
+          "text": "Remove"
+        },
+        "messages": {
+          "saved": "Minecraft link saved successfully.",
+          "removed": "Minecraft link removed successfully.",
+          "invalidNick": "Invalid Minecraft username.",
+          "invalidId": "Enter a valid Discord ID or username. Account existence is not checked.",
+          "notFound": "No saved link was found for this identifier.",
+          "duplicate": "A link with that identifier already exists."
+        }
+      },
+      "autoLinkOwnAccount": {
+        "name": "Automatically link my account",
+        "description": "Automatically displays your Minecraft head when connected to Discord. This link is only used locally. Your Minecraft username is sent to the image provider to retrieve your head. Offline accounts may display another player’s skin if their names match. Disable this option to avoid that."
+      },
+      "muteKey": {
+        "name": "Toggle mute",
+        "description": "Key to mute or unmute your microphone in Discord. Unassigned means the hotkey is disabled."
+      },
+      "deafenKey": {
+        "name": "Toggle deafen",
+        "description": "Key to deafen or undeafen yourself in Discord. Unassigned means the hotkey is disabled."
+      },
+      "manageMinecraftLinks": {
+        "name": "Manage Minecraft Links",
+        "description": "View, edit or remove your saved local Minecraft links.",
+        "savedLinks": {
+          "name": "Saved links",
+          "description": "Select a link from the list. Edit the Discord identifier and Minecraft username, then save, or remove the selected link. An empty list means no links are saved.",
+          "discordHint": "Discord ID or username",
+          "minecraftHint": "Minecraft username",
+          "save": "Save",
+          "remove": "Remove"
+        }
+      }
+    },
+    "hudWidget": {
+      "discordVoice": {
+        "name": "LabyCord",
+        "notConnected": "Discord is not connected",
+        "noChannel": "Not in a voice channel",
+        "more": "more",
+        "preview": {
+          "channel": "Gaming Room",
+          "speaker": "Emily",
+          "muted": "James",
+          "deafened": "Sophie",
+          "serverMuted": "Jack"
+        },
+        "showBackground": {
+          "name": "Show Background",
+          "description": "Draws a dark panel behind the list. Turned off, the list is fully transparent."
+        },
+        "showFrames": {
+          "name": "Show Frames",
+          "description": "Shows a framed square next to each name. Without frames, the list is more compact."
+        },
+        "showStatusIcons": {
+          "name": "Show Status Icons",
+          "description": "Shows a microphone or headphones icon next to users who are muted or deafened. Red icons mean the server did it."
+        },
+        "speakersFirst": {
+          "name": "Prioritize Speakers",
+          "description": "When the channel has more users than can be shown, the ones speaking and yourself are shown first."
+        },
+        "showHiddenCount": {
+          "name": "Show Hidden Count",
+          "description": "Adds a line with the number of users that do not fit in the list."
+        },
+        "maxDisplayedUsers": {
+          "name": "Displayed Users",
+          "description": "Maximum number of users shown in the list."
+        },
+        "maxNameLength": {
+          "name": "Maximum Name Length",
+          "description": "Usernames and the channel name longer than this are cut off with an ellipsis so the list does not get too wide."
+        },
+        "showHeads": {
+          "name": "Show heads",
+          "description": "Displays the 3D Minecraft head if an account is linked. If there is no link or this option is disabled, the Discord avatar setting is used. Images are downloaded from the internet."
+        },
+        "showDiscordAvatars": {
+          "name": "Show Discord avatars",
+          "description": "Displays the Discord avatar when no Minecraft head is used. Disable this option to display the first letter of the name instead. If no avatar is available, the initial is displayed."
+        },
+        "fitToScreen": {
+          "name": "Fit to screen",
+          "description": "Reduces the number of displayed users if the list does not fit the screen height."
+        },
+        "unknownChannel": "Voice channel",
+        "unknownUser": "Unknown user"
+      }
+    },
+    "chat": {
+      "join": " joined the voice channel",
+      "leave": " left the voice channel",
+      "mute": " muted",
+      "unmute": " unmuted",
+      "deafen": " deafened",
+      "undeafen": " undeafened"
+    }
+  }
+}

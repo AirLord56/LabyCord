@@ -1,0 +1,4 @@
+DiscordStatus {
+    width: 110;
+    height: 20;
+}

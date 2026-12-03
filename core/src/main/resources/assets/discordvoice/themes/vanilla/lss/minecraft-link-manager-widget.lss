@@ -1,0 +1,22 @@
+MinecraftLinkManager {
+  width: 100%;
+  height: fit-content;
+  space-between-entries: 3;
+
+  .link-dropdown {
+    width: 100%;
+    height: 20;
+  }
+
+  .link-field {
+    width: 100%;
+    height: 20;
+  }
+
+  .link-actions {
+    width: 100%;
+    height: 20;
+    space-between-entries: 3;
+    layout: spread;
+  }
+}
